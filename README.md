@@ -7,7 +7,6 @@ An analysis in Python (pandas) of every astronaut who reached orbit from 1961 to
 ## Question
 
 **Main question:** How has the number of countries sending people to space changed since 1961?
-
 **Sub-questions:**
 1. How do countries without their own human launch rockets get their astronauts to space?
 2. How has participation by countries outside the three launch nations (United States, Russia/USSR, China) changed over time?
