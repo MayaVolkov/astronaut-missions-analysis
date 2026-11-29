@@ -4,10 +4,12 @@ How has the number of countries sending people to space changed since 1961?
 
 An analysis in Python (pandas) of every astronaut who reached orbit from 1961 to 2026, combining three data sources into one cleaned dataset of 1,428 astronaut seats.
 
+![Number of countries sending astronauts to orbit each year, 1961–2026](countries_per_year.png)
+
 ## Question
 
 **Main question:** How has the number of countries sending people to space changed since 1961?
-![Number of countries sending astronauts to orbit each year, 1961–2026](images/countries_per_year.png)
+
 **Sub-questions:**
 1. How do countries without their own human launch rockets get their astronauts to space?
 2. How has participation by countries outside the three launch nations (United States, Russia/USSR, China) changed over time?
