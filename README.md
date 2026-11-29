@@ -25,11 +25,11 @@ An analysis in Python (pandas) of every astronaut who reached orbit from 1961 to
 The Wikipedia page is saved as a raw HTML snapshot in this repo, so the notebook gives the same results every time anyone runs it, even after the live page changes.
 
 ## Findings
-
-- **[COUNTRIES OVER TIME: 1–2 sentences from your Summary cell, e.g. how the count grew and where the bursts and plateaus are]**
-- **44 countries** have sent at least one astronaut to orbit.
-- Countries outside the three launch nations hold about **11% of seats** but about **16% of the people** who have flown, because US, Russian, and Chinese astronauts fly repeat missions more often.
-- **[CARRIERS: 1 sentence on how other countries got to orbit, e.g. Soviet/Russian Soyuz seats vs. US Shuttle seats, and the rise of US commercial flights in the 2020s]**
+- **44 countries** have sent astronauts to orbit. Only the Soviet Union and the United States flew until 1978, when Czechoslovakia, Poland and East Germany sent their first astronauts. Since then, new countries have joined in bursts followed by plateaus, and 2025 was the highest year so far, with **11 countries**.
+- Countries without their own crewed rockets reach orbit on another nation's or a company's spacecraft. Russia has been the most consistent ride: after the Space Shuttle retired in 2011, Russia carried **21 of the 23** seats for these countries in the 2010s. China has so far carried only its own astronauts.
+- In the 2020s, **US commercial missions** (such as Axiom) became a new route, carrying **16 of 33** seats for these countries so far this decade.
+- The 2020s already include **19** of these countries, more than any full decade, even though the decade isn't over.
+- These countries hold about **11% of seats** but about **16% of the people** who have flown, because US, Russian and Chinese astronauts fly repeat missions more often.
 
 ## Methods & key decisions
 
