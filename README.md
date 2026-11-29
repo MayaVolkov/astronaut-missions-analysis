@@ -1,36 +1,57 @@
-[README (2).md](https://github.com/user-attachments/files/33224956/README.2.md)
-# Astronaut Missions Analysis (1961 to 2026)
-
-## Question
+# Astronaut Missions Analysis
 
 How has the number of countries sending people to space changed since 1961?
 
-**Sub-questions:**
+An analysis in Python (pandas) of every astronaut who reached orbit from 1961 to 2026, combining three data sources into one cleaned dataset of 1,428 astronaut seats.
 
+## Question
+
+**Main question:** How has the number of countries sending people to space changed since 1961?
+
+**Sub-questions:**
 1. How do countries without their own human launch rockets get their astronauts to space?
-2. How has participation in human spaceflight by countries outside the three launch nations (the US, the USSR/Russia, and China) changed since 1961?
+2. How has participation by countries outside the three launch nations (United States, Russia/USSR, China) changed over time?
 
 ## Data
 
-My data comes from two sources:
+| Source | Years | How it's used |
+|---|---|---|
+| [Astronaut Database](https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-07-14) (Stavnichuk & Corlett, via TidyTuesday) | 1961–2019 | Main historical data |
+| Hand-built rows from official mission pages (NASA, SpaceX, etc.) | 2020 | Fills the gap between the two other sources |
+| Wikipedia, *List of human spaceflights, 2021–present* | 2021–2026 | Recent missions, saved as a dated snapshot ([SNAPSHOT DATE]) in this repo |
 
-- **1961 to early 2020:** a public astronaut database published by Mariya Stavnichuk and Tatsuya Corlett in 2020. I got it from [TidyTuesday](https://github.com/rfordatascience/tidytuesday), a public GitHub repo that publishes clean datasets for people to practice on.
-- **Early 2020 to 2026:** this dataset stops in early 2020, and answering my question requires the most current data. For missions flown after that, I'm collecting information from public Wikipedia pages.
+The Wikipedia page is saved as a raw HTML snapshot in this repo, so the notebook gives the same results every time anyone runs it, even after the live page changes.
 
-## Scope
+## Findings
 
-I included all orbital flights from 1961 to 2026. 1961 is when the first human orbital flight happened, and going through 2026 gives me the most up-to-date picture.
+- **[COUNTRIES OVER TIME: 1–2 sentences from your Summary cell, e.g. how the count grew and where the bursts and plateaus are]**
+- **44 countries** have sent at least one astronaut to orbit.
+- Countries outside the three launch nations hold about **11% of seats** but about **16% of the people** who have flown, because US, Russian, and Chinese astronauts fly repeat missions more often.
+- **[CARRIERS: 1 sentence on how other countries got to orbit, e.g. Soviet/Russian Soyuz seats vs. US Shuttle seats, and the rise of US commercial flights in the 2020s]**
 
-I chose not to include suborbital flights. Most recent suborbital flights are commercial trips that aren't tied to a national space agency or research program, so they reflect space tourism more than national participation in spaceflight.
+## Methods & key decisions
 
-## Why this matters
+- **Orbit only:** counts astronauts who reached orbit. Failed launches (Challenger, Soyuz MS-10) and suborbital flights are excluded, because the question is about arrivals, not attempts.
+- **Countries as they existed at flight time:** each astronaut is labeled by the country they flew for in that year. USSR and Russia count as one country, since Russia continued the USSR. Czechoslovakia/Slovakia and East Germany stay separate, since those countries split or existed alongside another.
+- **Dual nationality:** labeled by the flag on official mission sources. Michael López-Alegría flew for both the United States and Spain on Axiom-1 and Axiom-3, so he counts for both.
+- **Carriers labeled by who ran the mission:** agency-run flights count as that country (including NASA missions on SpaceX spacecraft). Privately run missions such as Axiom and Inspiration4 get a separate "US commercial" label.
+- **Data checks:** systematic checks (one launch year per mission, countries per year, first flight per country) found and fixed errors such as wrong mission years, verified against NASA and other official sources.
 
-Space is one of the last true frontiers. Making human spaceflight accessible to more countries means more people, ideas, and global resources directed toward space research.
+## Limitations
+
+- 2026 is a partial year, so its counts are not complete.
+- The analysis shows *what* happened and *when*, not *why* countries joined when they did.
+- Names are written differently across sources, so the people-based share is an estimate. Seats are used as the main measure.
+
+## Next steps
+
+- Connect the bursts in participation to their history, such as Soviet and US guest astronaut programs.
+- Add sex back into the newer data to study how women's participation has changed.
 
 ## Tools
 
-Python, pandas, Google Colab
+Python, pandas, matplotlib, Google Colab
 
-## Status
+## How to run
 
-In progress. I'm rebuilding this analysis step by step and will add findings as I go.
+Open the notebook in Google Colab and choose **Runtime → Run all**. It loads all data from this repo, so no downloads or setup are needed.
