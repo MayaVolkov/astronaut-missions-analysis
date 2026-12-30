@@ -8,8 +8,6 @@ An analysis in Python (pandas) of every astronaut who reached orbit from 1961 to
 
 ## Interactive dashboard
 
-[![Who Goes to Space? Tableau dashboard](dashboard.png)](https://public.tableau.com/app/profile/maya.volkov/viz/WhoGoestoSpaceAstronautNationalityOverTime_/Dashboard1)
-
 **[Explore the dashboard on Tableau Public](https://public.tableau.com/app/profile/maya.volkov/viz/WhoGoestoSpaceAstronautNationalityOverTime_/Dashboard1)**
 
 It shows how many countries flew each year, where the astronauts were from, and who launched them. It also highlights the 2012 to 2019 gap in US crewed launches and Russia's record of launching crews in 64 of 66 years.
