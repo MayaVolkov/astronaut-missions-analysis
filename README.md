@@ -6,6 +6,16 @@ An analysis in Python (pandas) of every astronaut who reached orbit from 1961 to
 
 ![Number of countries sending astronauts to orbit each year, 1961–2026](countries_per_year.png)
 
+## Interactive dashboard
+
+[![Who Goes to Space? Tableau dashboard](dashboard.png)](https://public.tableau.com/app/profile/maya.volkov/viz/WhoGoestoSpaceAstronautNationalityOverTime_/Dashboard1)
+
+**[Explore the dashboard on Tableau Public](https://public.tableau.com/app/profile/maya.volkov/viz/WhoGoestoSpaceAstronautNationalityOverTime_/Dashboard1)**
+
+It shows how many countries flew each year, where the astronauts were from, and who launched them. It also highlights the 2012 to 2019 gap in US crewed launches and Russia's record of launching crews in 64 of 66 years.
+
+*The dashboard counts each astronaut once per year, while the analysis below counts seats, so some totals differ.*
+
 ## Question
 
 **Main question:** How has the number of countries sending people to space changed since 1961?
@@ -20,7 +30,7 @@ An analysis in Python (pandas) of every astronaut who reached orbit from 1961 to
 |---|---|---|
 | [Astronaut Database](https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-07-14) (Stavnichuk & Corlett, via TidyTuesday) | 1961–2019 | Main historical data |
 | Hand-built rows from official mission pages (NASA, SpaceX, etc.) | 2020 | Fills the gap between the two other sources |
-| Wikipedia, *List of human spaceflights, 2021–present* | 2021–2026 | Recent missions, saved as a dated snapshot ([SNAPSHOT DATE]) in this repo |
+| Wikipedia, *List of human spaceflights, 2021–present* | 2021–2026 | Recent missions, saved as a dated snapshot (November 11 2026) in this repo |
 
 The Wikipedia page is saved as a raw HTML snapshot in this repo, so the notebook gives the same results every time anyone runs it, even after the live page changes.
 
@@ -52,7 +62,7 @@ The Wikipedia page is saved as a raw HTML snapshot in this repo, so the notebook
 
 ## Tools
 
-Python, pandas, matplotlib, Google Colab
+Python, pandas, matplotlib, Google Colab, Tableau Public
 
 ## How to run
 
